@@ -1,0 +1,16 @@
+n = int(input("Enter a number: "))
+n2 = int(input("Enter another number: "))
+
+print("addition")
+print(n + n2)
+print("subtraction")
+print(n - n2)
+print("multiplication")
+print(n * n2)
+print("division")
+print(n / n2)
+print("exponentiation")
+print(n ** n2)
+print("remainder")
+print(n % n2)
+
